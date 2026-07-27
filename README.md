@@ -11,6 +11,12 @@ My main interests are **applied machine learning, data, optimization, and perfor
 - ⚙️ Improving my Python and C++ projects with testing, benchmarking, and automation
 - 🌍 Developing my technical communication in English for international opportunities
 
+## Featured project
+
+### [Data Layout & Parallel Ray Tracer](https://github.com/Nikk888/parallel-raytracer-cpp)
+
+A reproducible C++23 CPU ray tracer comparing sequential AoS and SoA layouts with a deterministic oneTBB implementation. It includes BVH acceleration, automated tests, GitHub Actions and a hosted benchmark in which the 4-thread version reached a **1.57x speedup** over the fastest sequential variant.
+
 ## Selected experience
 
 - **Data and workflow automation:** Python, pandas, Excel, Microsoft Power Automate, and Microsoft 365 workflows for financial, ESG, and document-processing use cases
